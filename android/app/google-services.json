@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "817874903259",
+    "project_id": "cctv-techapp",
+    "storage_bucket": "cctv-techapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:817874903259:android:5559e474e5c7dc4e232cfe",
+        "android_client_info": {
+          "package_name": "com.example.sktechapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7ABbIc-ujH757jhapE2P6meYo87bPo7I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

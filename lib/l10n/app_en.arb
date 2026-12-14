@@ -1,0 +1,1252 @@
+{
+  "@@locale": "en",
+  "appTitle": "SK Tech",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "splashTitle": "SK Technology",
+  "@splashTitle": {
+    "description": "Title displayed on the splash screen"
+  },
+  "splashSubtitle": "Technician Mobile Portal",
+  "@splashSubtitle": {
+    "description": "Subtitle displayed on the splash screen"
+  },
+  "placeholderScreenTitle": "Feature Placeholder",
+  "@placeholderScreenTitle": {
+    "description": "Title for placeholder screens"
+  },
+  "placeholderScreenMessage": "This module is under foundation setup.",
+  "@placeholderScreenMessage": {
+    "description": "Message for placeholder screens"
+  },
+  "errorNetwork": "A network error occurred. Please check your connectivity.",
+  "@errorNetwork": {
+    "description": "Network error message"
+  },
+  "errorServer": "Server error occurred. Please try again later.",
+  "@errorServer": {
+    "description": "Server error message"
+  },
+  "errorUnauthorized": "Session expired. Please log in again.",
+  "@errorUnauthorized": {
+    "description": "Unauthorized error message"
+  },
+  "errorUnknown": "An unexpected error occurred.",
+  "@errorUnknown": {
+    "description": "Unknown error message"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  "welcomeBack": "Welcome Back",
+  "@welcomeBack": {
+    "description": "Login screen heading"
+  },
+  "loginSubtitle": "Sign in to access your field technician portal",
+  "@loginSubtitle": {
+    "description": "Login screen subtitle"
+  },
+  "employeeIdLabel": "Employee ID or Email",
+  "@employeeIdLabel": {
+    "description": "Label for Employee ID or Email field"
+  },
+  "employeeIdHint": "Enter your Employee ID (e.g. TECH-24058)",
+  "@employeeIdHint": {
+    "description": "Hint for Employee ID field"
+  },
+  "passwordLabel": "Password",
+  "@passwordLabel": {
+    "description": "Label for Password field"
+  },
+  "passwordHint": "Enter your password",
+  "@passwordHint": {
+    "description": "Hint for Password field"
+  },
+  "rememberMe": "Remember Me",
+  "@rememberMe": {
+    "description": "Remember me checkbox text"
+  },
+  "forgotPassword": "Forgot Password?",
+  "@forgotPassword": {
+    "description": "Forgot password button label"
+  },
+  "loginButton": "Sign In",
+  "@loginButton": {
+    "description": "Login button text"
+  },
+  "supportText": "Need assistance? Contact SK Support Team",
+  "@supportText": {
+    "description": "Support text on login screen"
+  },
+  "demoCredentialsTitle": "Demo Credentials (Tap to fill)",
+  "@demoCredentialsTitle": {
+    "description": "Title for demo credentials box on login screen"
+  },
+  "forgotPasswordTitle": "Reset Password",
+  "@forgotPasswordTitle": {
+    "description": "Forgot password screen title"
+  },
+  "forgotPasswordSubtitle": "Enter your registered Employee ID or email to receive reset instructions.",
+  "@forgotPasswordSubtitle": {
+    "description": "Forgot password subtitle"
+  },
+  "sendResetLink": "Send Reset Link",
+  "@sendResetLink": {
+    "description": "Send reset link button"
+  },
+  "backToLogin": "Back to Sign In",
+  "@backToLogin": {
+    "description": "Back to login button"
+  },
+  "resetSuccessTitle": "Instructions Sent",
+  "@resetSuccessTitle": {
+    "description": "Reset password success title"
+  },
+  "resetSuccessMessage": "Password reset instructions have been sent to your account email.",
+  "@resetSuccessMessage": {
+    "description": "Reset password success message"
+  },
+  "invalidEmployeeId": "Please enter a valid Employee ID or Email",
+  "@invalidEmployeeId": {
+    "description": "Validation error for employee ID"
+  },
+  "invalidPassword": "Password must be at least 6 characters",
+  "@invalidPassword": {
+    "description": "Validation error for password"
+  },
+  "invalidCredentials": "Invalid Employee ID or password",
+  "@invalidCredentials": {
+    "description": "Error for failed login"
+  },
+  "greetingMorning": "Good Morning",
+  "@greetingMorning": {
+    "description": "Morning greeting"
+  },
+  "onlineStatus": "Online",
+  "@onlineStatus": {
+    "description": "Technician online status"
+  },
+  "todaysOverview": "Today's Overview",
+  "@todaysOverview": {
+    "description": "Dashboard overview section heading"
+  },
+  "kpiAssigned": "Assigned",
+  "@kpiAssigned": {
+    "description": "Assigned jobs KPI label"
+  },
+  "kpiInProgress": "In Progress",
+  "@kpiInProgress": {
+    "description": "In Progress jobs KPI label"
+  },
+  "kpiCompleted": "Completed",
+  "@kpiCompleted": {
+    "description": "Completed jobs KPI label"
+  },
+  "kpiPending": "Pending",
+  "@kpiPending": {
+    "description": "Pending jobs KPI label"
+  },
+  "activeJob": "Active Job",
+  "@activeJob": {
+    "description": "Active job section title"
+  },
+  "continueWork": "Continue Work",
+  "@continueWork": {
+    "description": "Continue work button text"
+  },
+  "viewDetails": "View Details",
+  "@viewDetails": {
+    "description": "View details button text"
+  },
+  "estimatedTime": "Est. Remaining:",
+  "@estimatedTime": {
+    "description": "Estimated remaining time label"
+  },
+  "todaysSchedule": "Today's Schedule",
+  "@todaysSchedule": {
+    "description": "Schedule section heading"
+  },
+  "quickActions": "Quick Actions",
+  "@quickActions": {
+    "description": "Quick actions section heading"
+  },
+  "scanEquipment": "Scan Equipment",
+  "@scanEquipment": {
+    "description": "Scan equipment action label"
+  },
+  "dailyReport": "Daily Report",
+  "@dailyReport": {
+    "description": "Daily report action label"
+  },
+  "uploadPhotos": "Upload Photos",
+  "@uploadPhotos": {
+    "description": "Upload photos action label"
+  },
+  "contactAdmin": "Contact Admin",
+  "@contactAdmin": {
+    "description": "Contact admin action label"
+  },
+  "performanceSummary": "Performance Summary",
+  "@performanceSummary": {
+    "description": "Performance summary section heading"
+  },
+  "completionRate": "Completion Rate",
+  "@completionRate": {
+    "description": "Completion rate label"
+  },
+  "avgRating": "Average Rating",
+  "@avgRating": {
+    "description": "Average rating label"
+  },
+  "hoursWorked": "Hours Worked",
+  "@hoursWorked": {
+    "description": "Hours worked label"
+  },
+  "navHome": "Home",
+  "@navHome": {
+    "description": "Bottom nav home label"
+  },
+  "navOrders": "Orders",
+  "@navOrders": {
+    "description": "Bottom nav orders label"
+  },
+  "navWork": "Work",
+  "@navWork": {
+    "description": "Bottom nav work label"
+  },
+  "navReports": "Reports",
+  "@navReports": {
+    "description": "Bottom nav reports label"
+  },
+  "navProfile": "Profile",
+  "@navProfile": {
+    "description": "Bottom nav profile label"
+  },
+  "myOrdersTitle": "My Orders",
+  "@myOrdersTitle": {
+    "description": "Title for Orders screen"
+  },
+  "searchHint": "Search Order ID, Customer, Title...",
+  "@searchHint": {
+    "description": "Orders search bar hint"
+  },
+  "filterAll": "All",
+  "@filterAll": {
+    "description": "Filter tab for all orders"
+  },
+  "filterAssigned": "Assigned",
+  "@filterAssigned": {
+    "description": "Filter tab for assigned orders"
+  },
+  "filterAccepted": "Accepted",
+  "@filterAccepted": {
+    "description": "Filter tab for accepted orders"
+  },
+  "filterInProgress": "In Progress",
+  "@filterInProgress": {
+    "description": "Filter tab for in progress orders"
+  },
+  "filterPending": "Pending",
+  "@filterPending": {
+    "description": "Filter tab for pending orders"
+  },
+  "filterCompleted": "Completed",
+  "@filterCompleted": {
+    "description": "Filter tab for completed orders"
+  },
+  "noOrdersFound": "No Orders Found",
+  "@noOrdersFound": {
+    "description": "Empty state title for orders"
+  },
+  "noOrdersMessage": "No service orders match your current filter or search criteria.",
+  "@noOrdersMessage": {
+    "description": "Empty state message for orders"
+  },
+  "priorityHigh": "High",
+  "@priorityHigh": {
+    "description": "High priority chip label"
+  },
+  "priorityMedium": "Medium",
+  "@priorityMedium": {
+    "description": "Medium priority chip label"
+  },
+  "priorityLow": "Low",
+  "@priorityLow": {
+    "description": "Low priority chip label"
+  },
+  "orderDetailsTitle": "Order Details",
+  "@orderDetailsTitle": {
+    "description": "Title for order details screen"
+  },
+  "customerDetails": "Customer Details",
+  "@customerDetails": {
+    "description": "Customer details card title"
+  },
+  "locationTitle": "Installation Location",
+  "@locationTitle": {
+    "description": "Location card title"
+  },
+  "scheduleDetails": "Schedule Details",
+  "@scheduleDetails": {
+    "description": "Schedule details title"
+  },
+  "equipmentDetails": "Equipment / Installation",
+  "@equipmentDetails": {
+    "description": "Equipment details title"
+  },
+  "installationProgress": "Installation Progress",
+  "@installationProgress": {
+    "description": "Progress stepper title"
+  },
+  "notesTitle": "Notes & Instructions",
+  "@notesTitle": {
+    "description": "Notes card title"
+  },
+  "customerNotes": "Customer Notes",
+  "@customerNotes": {
+    "description": "Customer notes label"
+  },
+  "adminInstructions": "Admin Instructions",
+  "@adminInstructions": {
+    "description": "Admin instructions label"
+  },
+  "actionStartWork": "Start Work",
+  "@actionStartWork": {
+    "description": "Start work primary button"
+  },
+  "actionPauseWork": "Pause Work",
+  "@actionPauseWork": {
+    "description": "Pause work button"
+  },
+  "actionResumeWork": "Resume Work",
+  "@actionResumeWork": {
+    "description": "Resume work button"
+  },
+  "actionNavigate": "Navigate",
+  "@actionNavigate": {
+    "description": "Navigate secondary button"
+  },
+  "actionCall": "Call",
+  "@actionCall": {
+    "description": "Call action button"
+  },
+  "actionMessage": "Message",
+  "@actionMessage": {
+    "description": "Message action button"
+  },
+  "orderNotFoundTitle": "Order Not Found",
+  "@orderNotFoundTitle": {
+    "description": "Title when requested order is invalid or missing"
+  },
+  "orderNotFoundMessage": "The requested service order details could not be located.",
+  "@orderNotFoundMessage": {
+    "description": "Message when requested order is invalid or missing"
+  },
+  "workProgressTitle": "Work Progress",
+  "@workProgressTitle": {
+    "description": "Title for Work Progress screen"
+  },
+  "workSummaryTitle": "Work Summary",
+  "@workSummaryTitle": {
+    "description": "Title for Work Summary section"
+  },
+  "installationStagesTitle": "Installation Stages",
+  "@installationStagesTitle": {
+    "description": "Title for Vertical Stepper section"
+  },
+  "stageBeforeInstallation": "Before Installation",
+  "@stageBeforeInstallation": {
+    "description": "Stage 1 title"
+  },
+  "stageInspection": "Inspection",
+  "@stageInspection": {
+    "description": "Stage 2 title"
+  },
+  "stageInstallation": "Installation",
+  "@stageInstallation": {
+    "description": "Stage 3 title"
+  },
+  "stageTesting": "Testing",
+  "@stageTesting": {
+    "description": "Stage 4 title"
+  },
+  "stageCompletion": "Completion",
+  "@stageCompletion": {
+    "description": "Stage 5 title"
+  },
+  "actionBeforePhotos": "Before Photos",
+  "@actionBeforePhotos": {
+    "description": "Action card for before photos"
+  },
+  "actionAddNote": "Add Note",
+  "@actionAddNote": {
+    "description": "Action card for adding note"
+  },
+  "workNotesLabel": "Technician Work Notes",
+  "@workNotesLabel": {
+    "description": "Work notes text field label"
+  },
+  "workNotesHint": "Enter progress updates, cable length used, or field notes...",
+  "@workNotesHint": {
+    "description": "Work notes text field hint"
+  },
+  "startTime": "Start Time",
+  "@startTime": {
+    "description": "Label for start time"
+  },
+  "elapsedTime": "Elapsed Time",
+  "@elapsedTime": {
+    "description": "Label for elapsed time"
+  },
+  "currentStage": "Current Stage",
+  "@currentStage": {
+    "description": "Label for current stage"
+  },
+  "statusNotStarted": "Not Started",
+  "@statusNotStarted": {
+    "description": "Work status Not Started"
+  },
+  "statusPaused": "Paused",
+  "@statusPaused": {
+    "description": "Work status Paused"
+  },
+  "beforePhotosTitle": "Before Installation Photos",
+  "@beforePhotosTitle": {
+    "description": "Title for Before Installation Photos screen"
+  },
+  "beforePhotosInstruction": "Please capture photos of the existing site and equipment conditions prior to beginning installation work.",
+  "@beforePhotosInstruction": {
+    "description": "Instructions for capturing before photos"
+  },
+  "areaSiteOverview": "Site Overview",
+  "@areaSiteOverview": {
+    "description": "Capture area: Site Overview"
+  },
+  "areaExistingEquipment": "Existing Equipment",
+  "@areaExistingEquipment": {
+    "description": "Capture area: Existing Equipment"
+  },
+  "areaInstallationArea": "Installation Area",
+  "@areaInstallationArea": {
+    "description": "Capture area: Installation Area"
+  },
+  "areaWiringConnection": "Wiring / Connection Area",
+  "@areaWiringConnection": {
+    "description": "Capture area: Wiring / Connection Area"
+  },
+  "takePhoto": "Take Photo",
+  "@takePhoto": {
+    "description": "Camera capture button text"
+  },
+  "chooseFromGallery": "Choose from Gallery",
+  "@chooseFromGallery": {
+    "description": "Gallery selection button text"
+  },
+  "retakePhoto": "Retake",
+  "@retakePhoto": {
+    "description": "Retake photo button text"
+  },
+  "deletePhoto": "Delete",
+  "@deletePhoto": {
+    "description": "Delete photo button text"
+  },
+  "continueToInspection": "Continue to Inspection",
+  "@continueToInspection": {
+    "description": "Continue to inspection submit button"
+  },
+  "photosCapturedCount": "Captured {current} / Required {total}",
+  "@photosCapturedCount": {
+    "description": "Photo count indicator",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "cameraPermissionDenied": "Camera permission was denied. Please grant permission in device settings.",
+  "@cameraPermissionDenied": {
+    "description": "Camera permission denied message"
+  },
+  "dailyReportsTitle": "Daily Reports",
+  "@dailyReportsTitle": {
+    "description": "Daily Reports title"
+  },
+  "addReport": "Add Report",
+  "@addReport": {
+    "description": "Add Report action button"
+  },
+  "todaysReportTitle": "Today's Report Status",
+  "@todaysReportTitle": {
+    "description": "Today's report card heading"
+  },
+  "reportStatusNotSubmitted": "Not Submitted",
+  "@reportStatusNotSubmitted": {
+    "description": "Report status Not Submitted"
+  },
+  "reportStatusDraft": "Draft",
+  "@reportStatusDraft": {
+    "description": "Report status Draft"
+  },
+  "reportStatusSubmitted": "Submitted",
+  "@reportStatusSubmitted": {
+    "description": "Report status Submitted"
+  },
+  "submitDailyReport": "Submit Daily Report",
+  "@submitDailyReport": {
+    "description": "Submit Daily Report button text"
+  },
+  "reportHistoryTitle": "Report History",
+  "@reportHistoryTitle": {
+    "description": "Report History section heading"
+  },
+  "noActiveJobTitle": "No Active Job",
+  "@noActiveJobTitle": {
+    "description": "Empty state title when no active job is assigned"
+  },
+  "noActiveJobMessage": "You currently have no active work assigned. Check back later or review your assigned orders.",
+  "@noActiveJobMessage": {
+    "description": "Empty state message when no active job is assigned"
+  },
+  "activeWorkTitle": "Active Work",
+  "@activeWorkTitle": {
+    "description": "Active Work section heading"
+  },
+  "siteInspectionTitle": "Site Inspection",
+  "@siteInspectionTitle": {
+    "description": "Title for Site Inspection screen"
+  },
+  "siteInfoTitle": "Site Information",
+  "@siteInfoTitle": {
+    "description": "Site Information section title"
+  },
+  "installationChecklistTitle": "Installation Checklist",
+  "@installationChecklistTitle": {
+    "description": "Installation Checklist section title"
+  },
+  "issueReportingTitle": "Issue Details",
+  "@issueReportingTitle": {
+    "description": "Issue reporting details section title"
+  },
+  "materialsCheckTitle": "Required Materials Check",
+  "@materialsCheckTitle": {
+    "description": "Materials check section title"
+  },
+  "inspectionSummaryTitle": "Inspection Summary",
+  "@inspectionSummaryTitle": {
+    "description": "Inspection summary section title"
+  },
+  "readyForInstallation": "Ready for Installation",
+  "@readyForInstallation": {
+    "description": "Inspection overall result status ready"
+  },
+  "issuesRequireAttention": "Issues Require Attention",
+  "@issuesRequireAttention": {
+    "description": "Inspection overall result status issues"
+  },
+  "statusPending": "Pending",
+  "@statusPending": {
+    "description": "Checklist status Pending"
+  },
+  "statusPassed": "Passed",
+  "@statusPassed": {
+    "description": "Checklist status Passed"
+  },
+  "statusFailed": "Failed",
+  "@statusFailed": {
+    "description": "Checklist status Failed"
+  },
+  "statusNotApplicable": "N/A",
+  "@statusNotApplicable": {
+    "description": "Checklist status Not Applicable"
+  },
+  "statusAvailable": "Available",
+  "@statusAvailable": {
+    "description": "Material status Available"
+  },
+  "statusMissing": "Missing",
+  "@statusMissing": {
+    "description": "Material status Missing"
+  },
+  "issueDescriptionLabel": "Issue Description",
+  "@issueDescriptionLabel": {
+    "description": "Label for issue description input"
+  },
+  "issueDescriptionHint": "Describe why this item failed inspection...",
+  "@issueDescriptionHint": {
+    "description": "Hint for issue description input"
+  },
+  "markForReview": "Mark issue for review",
+  "@markForReview": {
+    "description": "Checkbox for marking issue for review"
+  },
+  "totalChecks": "Total Checks",
+  "@totalChecks": {
+    "description": "Summary label total checks"
+  },
+  "missingMaterials": "Missing Materials",
+  "@missingMaterials": {
+    "description": "Summary label missing materials"
+  },
+  "workflowStepInspection": "Step 2 of 5",
+  "@workflowStepInspection": {
+    "description": "Workflow step indicator for inspection"
+  },
+  "customerNameLabel": "Customer Name",
+  "@customerNameLabel": {
+    "description": "Label for Customer Name"
+  },
+  "installationTypeLabel": "Installation Type",
+  "@installationTypeLabel": {
+    "description": "Label for Installation Type"
+  },
+  "siteAddressLabel": "Site Address",
+  "@siteAddressLabel": {
+    "description": "Label for Site Address"
+  },
+  "inspectionStatusLabel": "Inspection Status",
+  "@inspectionStatusLabel": {
+    "description": "Label for Inspection Status"
+  },
+  "validationFailedMessage": "Cannot continue: Critical checks failed or required items are incomplete.",
+  "@validationFailedMessage": {
+    "description": "Validation message when inspection checks fail"
+  },
+  "installationTitle": "Installation Execution",
+  "@installationTitle": {
+    "description": "Title for installation execution module"
+  },
+  "installationSubtitle": "Installation Execution Module Placeholder",
+  "@installationSubtitle": {
+    "description": "Subtitle for installation execution module placeholder"
+  },
+  "continueToInstallation": "Continue to Installation",
+  "@continueToInstallation": {
+    "description": "Primary action button to continue to installation"
+  },
+  "installationWorkTitle": "Installation Work",
+  "@installationWorkTitle": {
+    "description": "Title for active installation work execution screen"
+  },
+  "jobSummaryTitle": "Job Summary",
+  "@jobSummaryTitle": {
+    "description": "Section header for Job Summary"
+  },
+  "scheduledTimeLabel": "Scheduled Time",
+  "@scheduledTimeLabel": {
+    "description": "Label for Scheduled Time"
+  },
+  "estimatedDurationLabel": "Estimated Duration",
+  "@estimatedDurationLabel": {
+    "description": "Label for Estimated Duration"
+  },
+  "locationLabel": "Location",
+  "@locationLabel": {
+    "description": "Label for Location"
+  },
+  "installationProgressTitle": "Installation Progress",
+  "@installationProgressTitle": {
+    "description": "Title for installation progress section"
+  },
+  "overallProgress": "Overall Progress",
+  "@overallProgress": {
+    "description": "Label for overall progress percentage"
+  },
+  "currentStageLabel": "Current Stage",
+  "@currentStageLabel": {
+    "description": "Label for current stage"
+  },
+  "stagePreparation": "Preparation",
+  "@stagePreparation": {
+    "description": "Stage: Preparation"
+  },
+  "stageConfiguration": "Configuration",
+  "@stageConfiguration": {
+    "description": "Stage: Configuration"
+  },
+  "stageReadyForCompletion": "Ready for Completion",
+  "@stageReadyForCompletion": {
+    "description": "Stage: Ready for Completion"
+  },
+  "workTimerTitle": "Work Timer",
+  "@workTimerTitle": {
+    "description": "Title for work execution timer card"
+  },
+  "taskStatusPending": "Pending",
+  "@taskStatusPending": {
+    "description": "Task status Pending"
+  },
+  "taskStatusInProgress": "In Progress",
+  "@taskStatusInProgress": {
+    "description": "Task status In Progress"
+  },
+  "taskStatusCompleted": "Completed",
+  "@taskStatusCompleted": {
+    "description": "Task status Completed"
+  },
+  "taskStatusBlocked": "Blocked",
+  "@taskStatusBlocked": {
+    "description": "Task status Blocked"
+  },
+  "installationTasksTitle": "Installation Tasks",
+  "@installationTasksTitle": {
+    "description": "Title for installation tasks section"
+  },
+  "materialsUsedTitle": "Materials Used",
+  "@materialsUsedTitle": {
+    "description": "Title for materials used section"
+  },
+  "materialUsedMark": "Used",
+  "@materialUsedMark": {
+    "description": "Status text for used material"
+  },
+  "saveProgressButton": "Save Progress",
+  "@saveProgressButton": {
+    "description": "Button to save installation progress update"
+  },
+  "continueToAfterPhotos": "Continue to After Photos",
+  "@continueToAfterPhotos": {
+    "description": "Primary button text to continue to after photos"
+  },
+  "installationValidationFailed": "Cannot continue: All required installation tasks must be completed.",
+  "@installationValidationFailed": {
+    "description": "Validation error message when trying to proceed with incomplete tasks"
+  },
+  "afterPhotosTitle": "After Photos",
+  "@afterPhotosTitle": {
+    "description": "Title for After Photos module"
+  },
+  "afterPhotosSubtitle": "After Installation Photos Module Placeholder",
+  "@afterPhotosSubtitle": {
+    "description": "Subtitle for after photos placeholder"
+  },
+  "afterInstallationTitle": "After Installation Photos",
+  "@afterInstallationTitle": {
+    "description": "Title for after installation photos screen"
+  },
+  "completedStagesLabel": "Completed Stages",
+  "@completedStagesLabel": {
+    "description": "Label for completed installation stages"
+  },
+  "photoRequirementsTitle": "Photo Requirements",
+  "@photoRequirementsTitle": {
+    "description": "Title for photo requirements section"
+  },
+  "photoCountLabel": "Captured {captured} / Required {required}",
+  "@photoCountLabel": {
+    "description": "Progress text for photo captures",
+    "placeholders": {
+      "captured": { "type": "int" },
+      "required": { "type": "int" }
+    }
+  },
+  "completionNotesTitle": "Completion Notes",
+  "@completionNotesTitle": {
+    "description": "Title for completion notes section"
+  },
+  "completionNotesHint": "Enter a summary describing the completed installation work...",
+  "@completionNotesHint": {
+    "description": "Hint text for completion notes input"
+  },
+  "continueToCompletion": "Continue to Completion",
+  "@continueToCompletion": {
+    "description": "Primary button action to continue to completion"
+  },
+  "afterPhotosValidationFailed": "Cannot continue: Please capture all required photos and enter completion notes.",
+  "@afterPhotosValidationFailed": {
+    "description": "Validation error message when required photos or notes are missing"
+  },
+  "compareBeforeAfter": "Before → After",
+  "@compareBeforeAfter": {
+    "description": "Button text to view Before vs After photo comparison"
+  },
+  "beforePhotoLabel": "Before Photo",
+  "@beforePhotoLabel": {
+    "description": "Label for before installation photo"
+  },
+  "afterPhotoLabel": "After Photo",
+  "@afterPhotoLabel": {
+    "description": "Label for after installation photo"
+  },
+  "completionTitle": "Work Completion",
+  "@completionTitle": {
+    "description": "Title for work completion placeholder module"
+  },
+  "completionSubtitle": "Work Completion & Customer Sign-off Module Placeholder",
+  "@completionSubtitle": {
+    "description": "Subtitle for work completion placeholder"
+  },
+  "completeInstallationTitle": "Complete Installation",
+  "@completeInstallationTitle": {
+    "description": "Title for complete installation header"
+  },
+  "completionHeaderStatus": "Status",
+  "@completionHeaderStatus": {
+    "description": "Status label in completion header"
+  },
+  "completionSummaryTitle": "Completion Summary",
+  "@completionSummaryTitle": {
+    "description": "Title for completion summary card"
+  },
+  "workDurationLabel": "Total Work Duration",
+  "@workDurationLabel": {
+    "description": "Label for work duration"
+  },
+  "verificationChecklistTitle": "Installation Verification Checklist",
+  "@verificationChecklistTitle": {
+    "description": "Title for installation verification checklist"
+  },
+  "verificationChecklistSubtitle": "All required items must be verified prior to technician submission.",
+  "@verificationChecklistSubtitle": {
+    "description": "Subtitle for verification checklist"
+  },
+  "checklistItemInstallationCompleted": "Installation Completed",
+  "@checklistItemInstallationCompleted": {
+    "description": "Checklist item title: Installation Completed"
+  },
+  "checklistItemEquipmentTested": "Equipment Tested",
+  "@checklistItemEquipmentTested": {
+    "description": "Checklist item title: Equipment Tested"
+  },
+  "checklistItemCameraFeedsVerified": "Camera Feeds Verified",
+  "@checklistItemCameraFeedsVerified": {
+    "description": "Checklist item title: Camera Feeds Verified"
+  },
+  "checklistItemRecordingVerified": "Recording Verified",
+  "@checklistItemRecordingVerified": {
+    "description": "Checklist item title: Recording Verified"
+  },
+  "checklistItemNetworkChecked": "Network Checked",
+  "@checklistItemNetworkChecked": {
+    "description": "Checklist item title: Network Checked"
+  },
+  "checklistItemSiteCleaned": "Site Cleaned",
+  "@checklistItemSiteCleaned": {
+    "description": "Checklist item title: Site Cleaned"
+  },
+  "checklistItemCustomerHandoverCompleted": "Customer Handover Completed",
+  "@checklistItemCustomerHandoverCompleted": {
+    "description": "Checklist item title: Customer Handover Completed"
+  },
+  "itemCompleted": "Completed",
+  "@itemCompleted": {
+    "description": "Badge/Status label: Completed"
+  },
+  "itemNotCompleted": "Not Completed",
+  "@itemNotCompleted": {
+    "description": "Badge/Status label: Not Completed"
+  },
+  "finalNotesTitle": "Final Notes",
+  "@finalNotesTitle": {
+    "description": "Title for final notes section"
+  },
+  "completionSummaryInputLabel": "Completion Summary *",
+  "@completionSummaryInputLabel": {
+    "description": "Label for completion summary input"
+  },
+  "completionSummaryInputHint": "Provide a summary of the completed installation work...",
+  "@completionSummaryInputHint": {
+    "description": "Hint for completion summary input"
+  },
+  "issuesEncounteredLabel": "Issues Encountered",
+  "@issuesEncounteredLabel": {
+    "description": "Label for issues encountered input"
+  },
+  "issuesEncounteredHint": "List any challenges or anomalies encountered during installation...",
+  "@issuesEncounteredHint": {
+    "description": "Hint for issues encountered input"
+  },
+  "additionalNotesLabel": "Additional Notes",
+  "@additionalNotesLabel": {
+    "description": "Label for additional notes input"
+  },
+  "additionalNotesHint": "Any special instructions or observations...",
+  "@additionalNotesHint": {
+    "description": "Hint for additional notes input"
+  },
+  "recommendedFollowUpLabel": "Recommended Follow-up",
+  "@recommendedFollowUpLabel": {
+    "description": "Label for recommended follow-up input"
+  },
+  "recommendedFollowUpHint": "Recommended maintenance or future upgrades...",
+  "@recommendedFollowUpHint": {
+    "description": "Hint for recommended follow-up input"
+  },
+  "customerHandoverTitle": "Customer Handover",
+  "@customerHandoverTitle": {
+    "description": "Title for customer handover section"
+  },
+  "handoverStatusLabel": "Handover Status",
+  "@handoverStatusLabel": {
+    "description": "Label for handover status selection"
+  },
+  "handoverCompleted": "Completed",
+  "@handoverCompleted": {
+    "description": "Handover status: Completed"
+  },
+  "handoverPending": "Pending",
+  "@handoverPending": {
+    "description": "Handover status: Pending"
+  },
+  "handoverCustomerAbsent": "Customer Absent",
+  "@handoverCustomerAbsent": {
+    "description": "Handover status: Customer Absent"
+  },
+  "customerRemarksLabel": "Customer Remarks",
+  "@customerRemarksLabel": {
+    "description": "Label for customer remarks field"
+  },
+  "customerRemarksHint": "Enter feedback or comments from the customer...",
+  "@customerRemarksHint": {
+    "description": "Hint for customer remarks field"
+  },
+  "finalReviewTitle": "Final Installation Review",
+  "@finalReviewTitle": {
+    "description": "Title for final review section"
+  },
+  "reviewBeforePhotos": "Before Photos",
+  "@reviewBeforePhotos": {
+    "description": "Label for before photos count in final review"
+  },
+  "reviewAfterPhotos": "After Photos",
+  "@reviewAfterPhotos": {
+    "description": "Label for after photos count in final review"
+  },
+  "reviewCompletedTasks": "Completed Tasks",
+  "@reviewCompletedTasks": {
+    "description": "Label for completed tasks in final review"
+  },
+  "reviewInspectionResult": "Inspection Result",
+  "@reviewInspectionResult": {
+    "description": "Label for inspection result in final review"
+  },
+  "reviewMaterialsUsed": "Materials Used",
+  "@reviewMaterialsUsed": {
+    "description": "Label for materials used in final review"
+  },
+  "reviewTechnicianNotes": "Technician Notes",
+  "@reviewTechnicianNotes": {
+    "description": "Label for technician notes in final review"
+  },
+  "submitForVerificationButton": "Submit for Verification",
+  "@submitForVerificationButton": {
+    "description": "Action button text to submit completion for verification"
+  },
+  "submitConfirmationTitle": "Submit Installation?",
+  "@submitConfirmationTitle": {
+    "description": "Title for submission confirmation dialog"
+  },
+  "submitConfirmationMessage": "Are you sure you want to submit this installation for Admin Verification? Once submitted, the job status will change to Pending Verification.",
+  "@submitConfirmationMessage": {
+    "description": "Message for submission confirmation dialog"
+  },
+  "cancelButton": "Cancel",
+  "@cancelButton": {
+    "description": "Cancel button text"
+  },
+  "confirmSubmitButton": "Confirm & Submit",
+  "@confirmSubmitButton": {
+    "description": "Confirm submit button text"
+  },
+  "submissionSuccessTitle": "Submission Received!",
+  "@submissionSuccessTitle": {
+    "description": "Success screen title after submission"
+  },
+  "submissionSuccessMessage": "The installation has been successfully submitted for Admin Verification.",
+  "@submissionSuccessMessage": {
+    "description": "Success screen message after submission"
+  },
+  "submissionTimestampLabel": "Submitted At",
+  "@submissionTimestampLabel": {
+    "description": "Label for submission timestamp"
+  },
+  "statusPendingVerification": "Pending Verification",
+  "@statusPendingVerification": {
+    "description": "Status text for Pending Verification"
+  },
+  "backToWorkButton": "Back to Work",
+  "@backToWorkButton": {
+    "description": "Button to return to work dashboard"
+  },
+  "viewJobButton": "View Job Details",
+  "@viewJobButton": {
+    "description": "Button to view job details"
+  },
+  "validationChecklistError": "All required checklist items must be completed before submission.",
+  "@validationChecklistError": {
+    "description": "Validation error for incomplete checklist items"
+  },
+  "validationAfterPhotosError": "At least 1 after photo must be captured before submission.",
+  "@validationAfterPhotosError": {
+    "description": "Validation error for missing after photos"
+  },
+  "validationNotesError": "Completion summary is required before submission.",
+  "@validationNotesError": {
+    "description": "Validation error for missing completion notes"
+  },
+  "orderIdLabel": "Order ID",
+  "@orderIdLabel": {
+    "description": "Label for Order ID"
+  },
+  "completedTasksLabel": "Completed Tasks",
+  "@completedTasksLabel": {
+    "description": "Label for completed tasks"
+  },
+  "checklistItemInstallationCompletedDesc": "All physical components and mounting structures installed",
+  "@checklistItemInstallationCompletedDesc": {
+    "description": "Checklist item desc: Installation Completed"
+  },
+  "checklistItemEquipmentTestedDesc": "Power and functionality verified for all devices",
+  "@checklistItemEquipmentTestedDesc": {
+    "description": "Checklist item desc: Equipment Tested"
+  },
+  "checklistItemCameraFeedsVerifiedDesc": "Camera angles, focus, and live feed validated",
+  "@checklistItemCameraFeedsVerifiedDesc": {
+    "description": "Checklist item desc: Camera Feeds Verified"
+  },
+  "checklistItemRecordingVerifiedDesc": "NVR/DVR recording schedule and playback confirmed",
+  "@checklistItemRecordingVerifiedDesc": {
+    "description": "Checklist item desc: Recording Verified"
+  },
+  "checklistItemNetworkCheckedDesc": "Router connection, IP configuration, and remote access active",
+  "@checklistItemNetworkCheckedDesc": {
+    "description": "Checklist item desc: Network Checked"
+  },
+  "checklistItemSiteCleanedDesc": "Debris removed and site restored to clean condition",
+  "@checklistItemSiteCleanedDesc": {
+    "description": "Checklist item desc: Site Cleaned"
+  },
+  "checklistItemCustomerHandoverCompletedDesc": "System operation demonstrated to customer",
+  "@checklistItemCustomerHandoverCompletedDesc": {
+    "description": "Checklist item desc: Customer Handover Completed"
+  },
+  "notificationsTitle": "Notifications",
+  "@notificationsTitle": {
+    "description": "Title for Notifications screen"
+  },
+  "markAllAsRead": "Mark All as Read",
+  "@markAllAsRead": {
+    "description": "Button text to mark all notifications as read"
+  },
+  "filterAll": "All",
+  "@filterAll": {
+    "description": "Filter tab label for All notifications"
+  },
+  "filterUnread": "Unread",
+  "@filterUnread": {
+    "description": "Filter tab label for Unread notifications"
+  },
+  "filterJobs": "Jobs",
+  "@filterJobs": {
+    "description": "Filter tab label for Job notifications"
+  },
+  "filterSystem": "System",
+  "@filterSystem": {
+    "description": "Filter tab label for System notifications"
+  },
+  "noNotificationsTitle": "No notifications",
+  "@noNotificationsTitle": {
+    "description": "Empty state title for notifications"
+  },
+  "noNotificationsMessage": "You're all caught up! New notifications will appear here.",
+  "@noNotificationsMessage": {
+    "description": "Empty state subtitle for notifications"
+  },
+  "notificationTypeNewJob": "New Job",
+  "@notificationTypeNewJob": {
+    "description": "Label for New Job notification type"
+  },
+  "notificationTypeJobAssignment": "Job Assignment",
+  "@notificationTypeJobAssignment": {
+    "description": "Label for Job Assignment notification type"
+  },
+  "notificationTypeJobUpdate": "Job Update",
+  "@notificationTypeJobUpdate": {
+    "description": "Label for Job Update notification type"
+  },
+  "notificationTypeScheduleUpdate": "Schedule Update",
+  "@notificationTypeScheduleUpdate": {
+    "description": "Label for Schedule Update notification type"
+  },
+  "notificationTypeDailyReport": "Daily Report",
+  "@notificationTypeDailyReport": {
+    "description": "Label for Daily Report notification type"
+  },
+  "notificationTypeAdminMessage": "Admin Message",
+  "@notificationTypeAdminMessage": {
+    "description": "Label for Admin Message notification type"
+  },
+  "notificationTypeVerificationUpdate": "Verification Update",
+  "@notificationTypeVerificationUpdate": {
+    "description": "Label for Verification Update notification type"
+  },
+  "notificationTypeSystemNotification": "System Notification",
+  "@notificationTypeSystemNotification": {
+    "description": "Label for System Notification type"
+  },
+  "markAsReadAction": "Mark as Read",
+  "@markAsReadAction": {
+    "description": "Action label to mark single notification as read"
+  },
+  "deleteNotificationAction": "Delete",
+  "@deleteNotificationAction": {
+    "description": "Action label to delete notification"
+  },
+  "openNotificationAction": "Open Details",
+  "@openNotificationAction": {
+    "description": "Action label to open notification details"
+  },
+  "justNow": "Just now",
+  "@justNow": {
+    "description": "Timestamp for recent events"
+  },
+  "minutesAgo": "{count}m ago",
+  "@minutesAgo": {
+    "description": "Timestamp for minutes ago",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "hoursAgo": "{count}h ago",
+  "@hoursAgo": {
+    "description": "Timestamp for hours ago",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "daysAgo": "{count}d ago",
+  "@daysAgo": {
+    "description": "Timestamp for days ago",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "profileTitle": "Technician Profile",
+  "@profileTitle": {
+    "description": "Title for Profile screen"
+  },
+  "personalInfoSection": "Personal Information",
+  "@personalInfoSection": {
+    "description": "Section header for Personal Information"
+  },
+  "professionalInfoSection": "Professional Information",
+  "@professionalInfoSection": {
+    "description": "Section header for Professional Information"
+  },
+  "workSummarySection": "Work Performance Summary",
+  "@workSummarySection": {
+    "description": "Section header for Work Summary"
+  },
+  "settingsSection": "Settings & Preferences",
+  "@settingsSection": {
+    "description": "Section header for Settings"
+  },
+  "appInfoSection": "App Information",
+  "@appInfoSection": {
+    "description": "Section header for App Info"
+  },
+  "assignedServiceAreaLabel": "Assigned Service Area",
+  "@assignedServiceAreaLabel": {
+    "description": "Label for assigned service area"
+  },
+  "skillsLabel": "Skills & Technical Expertise",
+  "@skillsLabel": {
+    "description": "Label for skills list"
+  },
+  "certificationsLabel": "Certifications & Training",
+  "@certificationsLabel": {
+    "description": "Label for certifications list"
+  },
+  "experienceLabel": "Experience Level",
+  "@experienceLabel": {
+    "description": "Label for experience"
+  },
+  "workloadStatusLabel": "Current Workload Status",
+  "@workloadStatusLabel": {
+    "description": "Label for current workload status"
+  },
+  "totalJobsLabel": "Total Jobs",
+  "@totalJobsLabel": {
+    "description": "Label for total jobs count"
+  },
+  "completedJobsLabel": "Completed",
+  "@completedJobsLabel": {
+    "description": "Label for completed jobs count"
+  },
+  "pendingJobsLabel": "Pending",
+  "@pendingJobsLabel": {
+    "description": "Label for pending jobs count"
+  },
+  "completionRateLabel": "Completion Rate",
+  "@completionRateLabel": {
+    "description": "Label for completion rate percentage"
+  },
+  "averageRatingLabel": "Average Rating",
+  "@averageRatingLabel": {
+    "description": "Label for average technician rating"
+  },
+  "pushNotificationsToggle": "Push & Activity Notifications",
+  "@pushNotificationsToggle": {
+    "description": "Toggle label for push notifications"
+  },
+  "pushNotificationsSubtitle": "Receive instant updates for job assignments and updates",
+  "@pushNotificationsSubtitle": {
+    "description": "Subtitle for push notifications toggle"
+  },
+  "languageSettingLabel": "App Language",
+  "@languageSettingLabel": {
+    "description": "Label for language setting"
+  },
+  "themeSettingLabel": "Appearance / Theme",
+  "@themeSettingLabel": {
+    "description": "Label for theme setting"
+  },
+  "appVersionLabel": "App Version",
+  "@appVersionLabel": {
+    "description": "Label for app version"
+  },
+  "privacyPolicyButton": "Privacy Policy",
+  "@privacyPolicyButton": {
+    "description": "Button to view privacy policy"
+  },
+  "termsConditionsButton": "Terms & Conditions",
+  "@termsConditionsButton": {
+    "description": "Button to view terms and conditions"
+  },
+  "logoutButton": "Log Out",
+  "@logoutButton": {
+    "description": "Button text for logging out"
+  },
+  "logoutConfirmationTitle": "Log Out of SK Tech?",
+  "@logoutConfirmationTitle": {
+    "description": "Title for logout confirmation dialog"
+  },
+  "logoutConfirmationMessage": "Are you sure you want to log out? You will need to log back in with your employee ID and password.",
+  "@logoutConfirmationMessage": {
+    "description": "Message for logout confirmation dialog"
+  },
+  "onlineStatus": "Online / Active",
+  "@onlineStatus": {
+    "description": "Status text for online"
+  },
+  "offlineStatus": "Offline / Away",
+  "@offlineStatus": {
+    "description": "Status text for offline"
+  },
+  "privacyPolicyContent": "SK Technology Technician Mobile App Privacy Policy...\n\nYour location data, service reports, and photo uploads are handled securely in compliance with enterprise data privacy standards.",
+  "@privacyPolicyContent": {
+    "description": "Content body for privacy policy"
+  },
+  "termsConditionsContent": "SK Technology Technician Mobile App Terms & Conditions...\n\nUse of this application is authorized strictly for SK Technology certified service engineers, technicians, and partners.",
+  "@termsConditionsContent": {
+    "description": "Content body for terms and conditions"
+  }
+}
+
+
+
+
